@@ -1,4 +1,4 @@
-<img width="1716" height="752" alt="image" src="https://github.com/user-attachments/assets/146e36ef-9cb9-4213-8be8-3203e5966162" />### Hi there 👋
+### Hi there 👋
 
 <h1 align="center">Hi 👋, I'm Nikki Arya</h1>
 <h3 align="center">A Web development Enthusiast</h3>
