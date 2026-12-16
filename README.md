@@ -1,13 +1,13 @@
-### Hi there 👋
+<img width="1716" height="752" alt="image" src="https://github.com/user-attachments/assets/146e36ef-9cb9-4213-8be8-3203e5966162" />### Hi there 👋
 
 <h1 align="center">Hi 👋, I'm Nikki Arya</h1>
 <h3 align="center">A Web development Enthusiast</h3>
 
 <img align="right" alt="coding" wudth="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/601014116770475.6068beff4640a.gif">
 
-- 🌱 I’m currently learning **Back-end development**
+- 🌱 I’m currently working as a **Front-end developer**
 
-- 💬 Ask me about **Programming languages - C,C++,Python , React , Front-end development**
+- 💬 Ask me about **Programming languages - Reactjs ,NextJs, Nodejs,Javacsript, C,C++,Python**
 
 - 📫 How to reach me **aryanikki2002@gmail.com**
 
